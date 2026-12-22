@@ -1,0 +1,11 @@
+/* Scoped to learning notes; no global theme override. */
+.lab-home,.lab-lesson{--file-line-width:820px;--h1-size:2em;--h2-size:1.35em;--h3-size:1.12em;--line-height-normal:1.75;--p-spacing:1.05rem}
+.lab-home h1,.lab-lesson h1{letter-spacing:-.035em;font-weight:720}
+.lab-home h2,.lab-lesson h2{margin-top:2rem;border-bottom:1px solid var(--background-modifier-border);padding-bottom:.45rem;letter-spacing:-.02em}
+.lab-home .callout,.lab-lesson .callout{border-radius:12px;border:1px solid rgba(var(--callout-color),.22);padding:14px 18px;margin:1.2em 0}
+.lab-lesson .markdown-rendered img,.lab-lesson img{border-radius:12px;max-width:100%;display:block;margin:1.4rem auto}
+.lab-lesson pre{border-radius:10px;padding:1rem}
+.lab-lesson table,.lab-home table{width:100%;font-size:.95em}
+.lab-lesson td,.lab-lesson th,.lab-home td,.lab-home th{padding:9px 12px}
+.lab-home .internal-embed.canvas-embed{height:540px}
+.lab-home .internal-link,.lab-lesson .internal-link{text-decoration:none}

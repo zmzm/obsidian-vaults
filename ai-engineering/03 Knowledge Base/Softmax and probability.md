@@ -1,9 +1,32 @@
-# Softmax and probability
-Status: introduced, not assessed.
-Logits are unnormalized scores. Softmax maps finite logits to positive probabilities summing to one.
+---
+cssclasses: [lab-lesson]
+module: M0
+---
+[[Home|⌂ Главная]] · [[M0 - Foundations|Модуль M0]]
+
+# Вероятности и Softmax
+
+> [!abstract] Текущий урок
+> Введено понятие logits. Проверка понимания ещё впереди.
+
+## 01 · От оценки к вероятности
+Модель вычисляет необработанные оценки возможных следующих токенов — logits. Они не обязаны быть положительными или суммироваться в единицу.
+
+![[softmax.svg]]
+
 $$p_i=\frac{e^{z_i}}{\sum_j e^{z_j}}$$
-Stable implementation subtracts max logit before exponentiation. Temperature T > 0 scales logits by 1/T; higher T flattens distribution, lower T sharpens it. Not a truth or intelligence control.
-Example logits [4,2,1,-1] for Warsaw, Krakow, Berlin, London are hypothetical.
-## Resume exercise
-Probabilities 70%, 20%, 10%. In 1000 independent samples from the same distribution, what counts do you expect? Must Warsaw always be chosen?
-[[Interactive Labs]] · [[M0 - Foundations]]
+
+Softmax преобразует конечные logits в положительные вероятности с суммой 1. Для численной устойчивости можно вычесть максимальный logit перед экспонентой.
+
+## 02 · Temperature (предварительно)
+При T > 0 делим logits на T перед softmax. Большая температура делает распределение более равномерным, меньшая — более концентрированным. Это не регулятор истинности.
+
+[[Interactive Labs|Softmax и Temperature]]
+
+## 03 · Продолжить обучение
+> [!question] Упражнение без ответа
+> Warsaw 70%, Krakow 20%, Berlin 10%. Если независимо выбрать токен 1000 раз по этому распределению, какие приблизительные количества ожидаются? Обязательно ли каждый раз выбирать Warsaw?
+
+
+---
+[[Precision and recall|← Предыдущий урок]] · [[Progress|Прогресс]]

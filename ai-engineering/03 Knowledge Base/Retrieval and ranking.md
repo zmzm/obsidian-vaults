@@ -1,8 +1,48 @@
-# Retrieval and ranking
-Exact search: embed query using compatible model, normalize, compute dot with each normalized document, rank descending, return up to K above threshold. Never sum coordinates independently.
+---
+cssclasses: [lab-lesson]
+module: M0
+---
+[[Home|⌂ Главная]] · [[M0 - Foundations|Модуль M0]]
+
+# Retrieval: ранжирование и пороги
+
+## 01 · Как работает точный поиск
 ```mermaid
 flowchart TD
-Q[Query] --> E[Embedding and normalization] --> D[Pairwise dot product] --> R[Ranking] --> K[Top K and threshold]
+Q[Запрос] --> E[Embedding и нормализация]
+E --> D[Dot product с каждым документом]
+D --> R[Ранжирование по убыванию]
+R --> K[Top-K и threshold]
 ```
-No universal threshold: tune on labeled queries. Lower threshold can admit useful and irrelevant documents; fixed K may still exclude useful results. Larger K increases context cost and may hurt downstream quality. Adaptive retrieval is a hypothesis, not a guarantee: expand only when evidence suggests insufficient context, test against fixed baseline.
-[[Precision and recall]] · [[Norm and cosine similarity]]
+Используем совместимую embedding-модель и метрику. Для нормализованных векторов dot равен cosine.
+
+## 02 · Два ограничения
+| Параметр | Значение |
+|---|---|
+| Top-K | Максимальное количество результатов |
+| Threshold | Минимальная допустимая оценка |
+
+Снижение threshold не гарантирует попадания нужного документа при фиксированном K. Увеличение K может добавить шум и увеличить контекст.
+
+> [!important] Универсального порога нет
+> Подбираем его на размеченных запросах, а не по интуиции.
+
+## 03 · Adaptive Retrieval
+```mermaid
+flowchart TD
+A[Первичный поиск] --> B{Достаточно информации?}
+B -->|Да| C[Выполнение]
+B -->|Нет| D[Расширение поиска]
+D --> C
+```
+Это проверяемая гипотеза в духе Minimum Sufficient Depth. Определение достаточности тоже может ошибаться и стоить ресурсов.
+
+## 04 · Практика
+[[Interactive Labs|Top-K и Threshold]]
+> [!question] Recall
+> Почему снижение порога при неизменном K может ничего не изменить?
+> [!success]- Ответ
+> Дополнительные кандидаты могут находиться ниже первых K позиций.
+
+---
+[[Norm and cosine similarity|← Предыдущий урок]] · [[Precision and recall|Следующий урок →]]

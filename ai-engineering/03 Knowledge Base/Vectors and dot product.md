@@ -1,12 +1,46 @@
-# Vectors and dot product
-A vector is an ordered array of coordinates. Embedding dimensions generally encode distributed features, not individual named concepts. Equal sums do not imply equal direction: [1,0] and [0,1].
+---
+cssclasses: [lab-lesson]
+module: M0
+---
+[[Home|⌂ Главная]] · [[M0 - Foundations|Модуль M0]]
+
+# Векторы и скалярное произведение
+
+> [!abstract] Цель
+> Понять, как числовые представления информации сравниваются между собой.
+
+## 01 · Интуиция
+Вектор — упорядоченный набор чисел. В embedding-моделях смысл распределён между координатами: обычно нельзя назвать первую координату «React», а вторую «Frontend».
+
+![[vectors.svg]]
+
+На рисунке три вектора имеют одинаковое направление, но разные длины.
+
+## 02 · Механизм
+Скалярное произведение — сумма произведений соответствующих координат двух векторов.
+
 $$a\cdot b=\sum_i a_i b_i$$
-Example [2,3,4] · [5,6,7] = 56. [2,1] · [4,2] = 10; doubling B yields 20 without changing direction.
+
+Для A = [2,1] и B = [4,2] получаем 2×4 + 1×2 = 10. Удвоим B: результат 20, направление прежнее.
+
+> [!warning] Типичная ошибка
+> Сумма координат одного вектора не является мерой сходства. [1,0] и [0,1] имеют одинаковую сумму, но перпендикулярны.
+
+## 03 · TypeScript
 ```ts
 function dot(a: number[], b: number[]): number {
   if (a.length !== b.length) throw Error("Dimension mismatch");
-  return a.reduce((s,x,i)=>s+x*b[i],0);
+  return a.reduce((sum, x, i) => sum + x * b[i], 0);
 }
 ```
-![[vectors.svg]]
-Next: [[Norm and cosine similarity]]. Applications: attention, retrieval.
+## 04 · Зачем в AI
+Dot product применяется при поиске по embeddings и вычислении оценок attention. Он чувствителен к длине вектора.
+## 05 · Практика
+[[Interactive Labs|Изменить координаты в тренажёре]].
+> [!question] Recall
+> Что произойдёт со скалярным произведением, если удвоить один вектор?
+> [!success]- Ответ
+> Удвоится; направление при положительном масштабировании не меняется.
+
+---
+[[Norm and cosine similarity|Следующий урок →]]

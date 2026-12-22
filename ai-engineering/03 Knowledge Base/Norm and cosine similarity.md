@@ -1,14 +1,55 @@
-# Norm and cosine similarity
+---
+cssclasses: [lab-lesson]
+module: M0
+---
+[[Home|⌂ Главная]] · [[M0 - Foundations|Модуль M0]]
+
+# Длина, нормализация и Cosine Similarity
+
+> [!abstract] Цель
+> Научиться сравнивать направления независимо от длины.
+
+## 01 · Длина (L2 norm)
+![[norm.svg]]
 $$\|a\|_2=\sqrt{\sum_i a_i^2}$$
+Для [3,4]: √(9+16)=5. Для [6,8]: 10. В многомерном пространстве просто добавляем остальные квадраты.
+
+## 02 · Косинусное сходство
 $$\cos(a,b)=\frac{a\cdot b}{\|a\|_2\|b\|_2}$$
-[3,4] has norm 5; [6,8] norm 10; dot=50; cosine=1. L2 normalization divides each coordinate by norm, yielding [0.6,0.8] for both. Zero vectors cannot be normalized.
+Для этих векторов dot = 50, cosine = 50/(5×10)=1.
+
+![[cosine.svg]]
+
+| Cosine | Геометрический смысл |
+|---|---|
+| 1 | Одинаковое направление |
+| 0 | Перпендикулярность |
+| -1 | Противоположное направление |
+
+> [!warning] Не вероятность
+> Cosine 0.9 не означает 90% релевантности. Метрика зависит от модели и задачи.
+
+## 03 · Нормализация
+Делим каждую координату на длину: [3,4]/5 = [0.6,0.8]; [6,8]/10 даёт то же. Длина становится 1, направление сохраняется. Нулевой вектор нормализовать нельзя.
+
 ```ts
-const norm = (v:number[]) => Math.sqrt(v.reduce((s,x)=>s+x*x,0));
-function normalize(v:number[]) {
-  const n=norm(v);
+const norm = (v: number[]) => Math.sqrt(v.reduce((s,x)=>s+x*x,0));
+function normalize(v: number[]) {
+  const n = norm(v);
   if (!n) throw Error("Zero vector");
-  return v.map(x=>x/n);
+  return v.map(x => x/n);
 }
 ```
-For unit vectors dot equals cosine. Cosine is in [-1,1], not a probability of relevance. Metric choice depends on embedding model.
-[[Vectors and dot product]] · [[Retrieval and ranking]] · [[Interactive Labs]]
+
+> [!tip] Инженерное применение
+> Для единичных векторов dot product равен cosine. Документы можно нормализовать заранее, если это соответствует выбранной модели и метрике.
+
+## 04 · Интерактивная практика
+[[Interactive Labs|Векторы и cosine]]
+> [!question] Recall
+> Почему нельзя просто сложить координаты нормализованных векторов?
+> [!success]- Ответ
+> Сумма теряет информацию о направлении. Нужно попарно перемножать координаты запроса и документа.
+
+---
+[[Vectors and dot product|← Предыдущий урок]] · [[Retrieval and ranking|Следующий урок →]]

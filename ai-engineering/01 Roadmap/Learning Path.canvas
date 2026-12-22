@@ -1,0 +1,246 @@
+{
+  "nodes": [
+    {
+      "id": "module0",
+      "type": "text",
+      "text": "## M0 · Math foundations\n[[M0 - Foundations|Открыть модуль]]",
+      "x": 0,
+      "y": 0,
+      "width": 290,
+      "height": 125,
+      "color": "4"
+    },
+    {
+      "id": "module1",
+      "type": "text",
+      "text": "## M1 · LLM fundamentals\n[[Curriculum|Программа и критерии]]",
+      "x": 0,
+      "y": 180,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module2",
+      "type": "text",
+      "text": "## M2 · Context engineering\n[[Curriculum|Программа и критерии]]",
+      "x": -340,
+      "y": 360,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module3",
+      "type": "text",
+      "text": "## M3 · Retrieval & memory\n[[Curriculum|Программа и критерии]]",
+      "x": -340,
+      "y": 720,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module4",
+      "type": "text",
+      "text": "## M4 · Evaluation\n[[Curriculum|Программа и критерии]]",
+      "x": 0,
+      "y": 360,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module5",
+      "type": "text",
+      "text": "## M5 · Agent-first\n[[Curriculum|Программа и критерии]]",
+      "x": 340,
+      "y": 360,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module6",
+      "type": "text",
+      "text": "## M6 · Orchestration\n[[Curriculum|Программа и критерии]]",
+      "x": 0,
+      "y": 720,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module7",
+      "type": "text",
+      "text": "## M7 · LLMOps\n[[Curriculum|Программа и критерии]]",
+      "x": 340,
+      "y": 720,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module8",
+      "type": "text",
+      "text": "## M8 · Governance\n[[Curriculum|Программа и критерии]]",
+      "x": 340,
+      "y": 900,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module9",
+      "type": "text",
+      "text": "## M9 · Adaptive systems\n[[Curriculum|Программа и критерии]]",
+      "x": -340,
+      "y": 1080,
+      "width": 290,
+      "height": 125
+    },
+    {
+      "id": "module10",
+      "type": "text",
+      "text": "## M10 · Capstone\n[[Curriculum|Программа и критерии]]",
+      "x": 0,
+      "y": 1260,
+      "width": 290,
+      "height": 125
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge0",
+      "fromNode": "module0",
+      "fromSide": "bottom",
+      "toNode": "module1",
+      "toSide": "top"
+    },
+    {
+      "id": "edge1",
+      "fromNode": "module0",
+      "fromSide": "bottom",
+      "toNode": "module4",
+      "toSide": "top"
+    },
+    {
+      "id": "edge2",
+      "fromNode": "module1",
+      "fromSide": "bottom",
+      "toNode": "module2",
+      "toSide": "top"
+    },
+    {
+      "id": "edge3",
+      "fromNode": "module1",
+      "fromSide": "bottom",
+      "toNode": "module5",
+      "toSide": "top"
+    },
+    {
+      "id": "edge4",
+      "fromNode": "module1",
+      "fromSide": "bottom",
+      "toNode": "module7",
+      "toSide": "top"
+    },
+    {
+      "id": "edge5",
+      "fromNode": "module2",
+      "fromSide": "bottom",
+      "toNode": "module3",
+      "toSide": "top"
+    },
+    {
+      "id": "edge6",
+      "fromNode": "module4",
+      "fromSide": "bottom",
+      "toNode": "module3",
+      "toSide": "top"
+    },
+    {
+      "id": "edge7",
+      "fromNode": "module2",
+      "fromSide": "bottom",
+      "toNode": "module6",
+      "toSide": "top"
+    },
+    {
+      "id": "edge8",
+      "fromNode": "module4",
+      "fromSide": "bottom",
+      "toNode": "module6",
+      "toSide": "top"
+    },
+    {
+      "id": "edge9",
+      "fromNode": "module5",
+      "fromSide": "bottom",
+      "toNode": "module6",
+      "toSide": "top"
+    },
+    {
+      "id": "edge10",
+      "fromNode": "module5",
+      "fromSide": "bottom",
+      "toNode": "module8",
+      "toSide": "top"
+    },
+    {
+      "id": "edge11",
+      "fromNode": "module6",
+      "fromSide": "bottom",
+      "toNode": "module8",
+      "toSide": "top"
+    },
+    {
+      "id": "edge12",
+      "fromNode": "module7",
+      "fromSide": "bottom",
+      "toNode": "module8",
+      "toSide": "top"
+    },
+    {
+      "id": "edge13",
+      "fromNode": "module3",
+      "fromSide": "bottom",
+      "toNode": "module9",
+      "toSide": "top"
+    },
+    {
+      "id": "edge14",
+      "fromNode": "module4",
+      "fromSide": "bottom",
+      "toNode": "module9",
+      "toSide": "top"
+    },
+    {
+      "id": "edge15",
+      "fromNode": "module8",
+      "fromSide": "bottom",
+      "toNode": "module9",
+      "toSide": "top"
+    },
+    {
+      "id": "edge16",
+      "fromNode": "module6",
+      "fromSide": "bottom",
+      "toNode": "module10",
+      "toSide": "top"
+    },
+    {
+      "id": "edge17",
+      "fromNode": "module7",
+      "fromSide": "bottom",
+      "toNode": "module10",
+      "toSide": "top"
+    },
+    {
+      "id": "edge18",
+      "fromNode": "module8",
+      "fromSide": "bottom",
+      "toNode": "module10",
+      "toSide": "top"
+    },
+    {
+      "id": "edge19",
+      "fromNode": "module9",
+      "fromSide": "bottom",
+      "toNode": "module10",
+      "toSide": "top"
+    }
+  ]
+}

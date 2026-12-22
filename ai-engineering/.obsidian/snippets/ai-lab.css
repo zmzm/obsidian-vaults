@@ -9,3 +9,9 @@
 .lab-lesson td,.lab-lesson th,.lab-home td,.lab-home th{padding:9px 12px}
 .lab-home .internal-embed.canvas-embed{height:540px}
 .lab-home .internal-link,.lab-lesson .internal-link{text-decoration:none}
+
+/* Reading mode refinements */
+.lab-home,.lab-lesson{--file-line-width:920px;--font-text-size:17px}
+.lab-home .metadata-container,.lab-lesson .metadata-container{display:none}
+.lab-lesson .math-block{font-size:1.25em;margin:1.4em 0}
+.lab-lesson .callout[data-callout="success"]{margin-top:.65em}

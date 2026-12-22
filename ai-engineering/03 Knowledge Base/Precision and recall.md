@@ -39,6 +39,7 @@ TP — найденные полезные; FP — найденные лишни
 [[Interactive Labs|Изменить Top-K и threshold]]
 > [!question] Recall
 > Из 20 полезных документов найдено 8; всего возвращено 10. Какие метрики?
+
 > [!success]- Ответ
 > Precision 80%, recall 40%.
 

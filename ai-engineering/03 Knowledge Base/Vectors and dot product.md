@@ -36,7 +36,13 @@ function dot(a: number[], b: number[]): number {
 ## 04 · Зачем в AI
 Dot product применяется при поиске по embeddings и вычислении оценок attention. Он чувствителен к длине вектора.
 ## 05 · Практика
-[[Interactive Labs|Изменить координаты в тренажёре]].
+
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "vectors"});
+```
+
+[[Interactive Labs|Изменить координаты в тренажёре]]. — автономная версия в браузере.
 > [!question] Recall
 > Что произойдёт со скалярным произведением, если удвоить один вектор?
 

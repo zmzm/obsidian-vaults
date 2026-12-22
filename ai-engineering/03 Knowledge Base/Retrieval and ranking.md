@@ -38,7 +38,13 @@ D --> C
 Это проверяемая гипотеза в духе Minimum Sufficient Depth. Определение достаточности тоже может ошибаться и стоить ресурсов.
 
 ## 04 · Практика
-[[Interactive Labs|Top-K и Threshold]]
+
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "retrieval"});
+```
+
+[[Interactive Labs|Top-K и Threshold]] — автономная версия в браузере.
 > [!question] Recall
 > Почему снижение порога при неизменном K может ничего не изменить?
 

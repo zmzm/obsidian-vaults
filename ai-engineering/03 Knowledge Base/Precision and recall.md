@@ -36,7 +36,13 @@ TP — найденные полезные; FP — найденные лишни
 > Хороший retrieval не гарантирует хороший итоговый ответ агента.
 
 ## 04 · Практика
-[[Interactive Labs|Изменить Top-K и threshold]]
+
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "retrieval"});
+```
+
+[[Interactive Labs|Изменить Top-K и threshold]] — автономная версия в браузере.
 > [!question] Recall
 > Из 20 полезных документов найдено 8; всего возвращено 10. Какие метрики?
 

@@ -15,3 +15,5 @@
 .lab-home .metadata-container,.lab-lesson .metadata-container{display:none}
 .lab-lesson .math-block{font-size:1.25em;margin:1.4em 0}
 .lab-lesson .callout[data-callout="success"]{margin-top:.65em}
+
+.ai-lab-widget{padding:18px;border:1px solid var(--background-modifier-border);border-radius:14px;background:var(--background-secondary);margin:1.2em 0}.ai-lab-widget label{display:flex;flex-direction:column;gap:6px;margin:12px 0}.ai-lab-widget input[type=range]{width:100%;accent-color:var(--interactive-accent)}.ai-lab-widget svg{display:block;width:100%;max-height:300px}.ai-lab-widget pre{white-space:pre-wrap;background:var(--background-primary);padding:12px;border-radius:8px}.ai-lab-track{height:10px;background:var(--background-modifier-border);border-radius:6px;margin:5px 0 10px;overflow:hidden}.ai-lab-track>div{height:100%;border-radius:6px}

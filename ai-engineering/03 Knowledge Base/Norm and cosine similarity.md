@@ -45,7 +45,13 @@ function normalize(v: number[]) {
 > Для единичных векторов dot product равен cosine. Документы можно нормализовать заранее, если это соответствует выбранной модели и метрике.
 
 ## 04 · Интерактивная практика
-[[Interactive Labs|Векторы и cosine]]
+
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "vectors"});
+```
+
+[[Interactive Labs|Векторы и cosine]] — автономная версия в браузере.
 > [!question] Recall
 > Почему нельзя просто сложить координаты нормализованных векторов?
 

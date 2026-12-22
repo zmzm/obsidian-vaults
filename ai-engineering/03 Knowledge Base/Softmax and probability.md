@@ -21,7 +21,13 @@ Softmax преобразует конечные logits в положительн
 ## 02 · Temperature (предварительно)
 При T > 0 делим logits на T перед softmax. Большая температура делает распределение более равномерным, меньшая — более концентрированным. Это не регулятор истинности.
 
-[[Interactive Labs|Softmax и Temperature]]
+
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "softmax"});
+```
+
+[[Interactive Labs|Softmax и Temperature]] — автономная версия в браузере.
 
 ## 03 · Продолжить обучение
 > [!question] Упражнение без ответа

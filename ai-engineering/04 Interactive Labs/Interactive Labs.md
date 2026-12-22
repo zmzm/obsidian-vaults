@@ -1,4 +1,19 @@
-# Interactive Labs
-Open [labs.html](labs.html) from the local vault folder in a browser. No network, dependencies or API keys. GitHub renders HTML as source, not a live application. Obsidian inline execution is not configured.
-The lab includes vectors, dot product, norm, normalization, cosine, ranked retrieval, threshold, precision/recall and softmax temperature. All data synthetic.
-[[M0 - Foundations]]
+# Интерактивные лаборатории
+[[Home|⌂ Главная]]
+
+Для встроенных тренажёров установи Dataview и включи Settings → Dataview → Enable JavaScript Queries. Код локальный, без сети. Включай JS только для доверенного Vault. Используй Reading view.
+
+## Векторы
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode:"vectors"});
+```
+## Retrieval
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode:"retrieval"});
+```
+## Softmax
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode:"softmax"});
+```
+
+Резервная версия: открой labs.html из этой папки в браузере. Все данные синтетические.

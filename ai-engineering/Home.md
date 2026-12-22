@@ -8,8 +8,8 @@ cssclasses: [lab-home]
 > Цель: Applied AI / Agentic Systems Engineer.
 
 > [!tip] Продолжить обучение
-> **[[Softmax and probability|M0.08 — Вероятности и Softmax]]**
-> Следующий шаг — упражнение по sampling. 
+> **[[M0 - Foundations|M0 — Повторение пяти пройденных блоков]]**
+> Пауза перед Gradient Descent. Перечитать конспекты и повторить упражнения в своём темпе.
 
 ## Учебный маршрут
 ![[Learning Path.canvas]]
@@ -19,7 +19,7 @@ cssclasses: [lab-home]
 > Теория, примеры TypeScript и интерактивные лаборатории.
 
 > [!example] [[Interactive Labs|Интерактивные тренажёры]]
-> Векторы, retrieval, Softmax.
+> Векторы, retrieval, Softmax, sampling, log probability, loss и perplexity.
 
 > [!info] [[Progress|Прогресс]] · [[Assessment|Проверки знаний]]
 > Освоение подтверждается упражнениями, а не количеством прочитанных страниц.

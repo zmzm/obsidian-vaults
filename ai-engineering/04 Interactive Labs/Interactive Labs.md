@@ -16,4 +16,28 @@ await dv.view("04 Interactive Labs/widget", {mode:"retrieval"});
 await dv.view("04 Interactive Labs/widget", {mode:"softmax"});
 ```
 
-Резервная версия: открой labs.html из этой папки в браузере. Все данные синтетические.
+## Sampling
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "sampling"});
+```
+
+## Log Probability
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "logprob"});
+```
+
+## Cross-Entropy
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "loss"});
+```
+
+## Perplexity
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "perplexity"});
+```
+
+Резервная версия labs.html содержит исходные три тренажёра. Новые доступны в Dataview. Все данные синтетические.

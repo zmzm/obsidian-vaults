@@ -11,7 +11,18 @@ cssclasses: [lab-lesson]
 | [[Norm and cosine similarity\|Norm, cosine, normalization]] | Повторить нормализацию |
 | [[Retrieval and ranking\|Retrieval и ranking]] | Повторить механизм |
 | [[Precision and recall\|Precision и Recall]] | Формулы применены |
-| [[Softmax and probability\|Вероятности и Softmax]] | Текущий |
+| [[Softmax and probability\|Logits, Softmax, Temperature]] | Повторение |
+| [[Sampling and decoding\|Sampling, Top-k, Top-p]] | Повторение |
+| [[Log probability\|Log Probability и Underflow]] | Повторение |
+| [[Cross entropy and NLL\|NLL и Cross-Entropy]] | Повторение |
+| [[Perplexity\|Perplexity]] | Повторение |
 
-## Впереди
-Матрицы, вероятности, cross entropy, perplexity, train/validation/test, leakage, gradient descent, confidence intervals, paired bootstrap. Полный объём — [[Curriculum]].
+## Пять блоков для повторения
+1. Векторы: первые два урока.
+2. Retrieval metrics: следующие два урока.
+3. Probability & Sampling: Softmax и Sampling.
+4. Numerical Stability: раздел Softmax о стабильности и Log Probability.
+5. Loss & Metrics: NLL, Cross-Entropy и Perplexity.
+
+## Впереди — пока пауза
+Gradient descent, backpropagation, матрицы (углубление), train/validation/test, leakage, confidence intervals, paired bootstrap. Полный объём — [[Curriculum]].

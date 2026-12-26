@@ -8,8 +8,8 @@ cssclasses: [lab-home]
 > Цель: Applied AI / Agentic Systems Engineer.
 
 > [!tip] Продолжить обучение
-> **[[M0 - Foundations|M0 — Повторение пяти пройденных блоков]]**
-> Пауза перед Gradient Descent. Перечитать конспекты и повторить упражнения в своём темпе.
+> **[[Gradient Descent|M0.21 — Gradient Descent]]**
+> Первые пять блоков повторены; начинаем Learning & Optimization.
 
 ## Учебный маршрут
 ![[Learning Path.canvas]]
@@ -19,7 +19,7 @@ cssclasses: [lab-home]
 > Теория, примеры TypeScript и интерактивные лаборатории.
 
 > [!example] [[Interactive Labs|Интерактивные тренажёры]]
-> Векторы, retrieval, Softmax, sampling, log probability, loss и perplexity.
+> Векторы, retrieval, Softmax, sampling, log probability, loss, perplexity и gradient descent.
 
 > [!info] [[Progress|Прогресс]] · [[Assessment|Проверки знаний]]
 > Освоение подтверждается упражнениями, а не количеством прочитанных страниц.

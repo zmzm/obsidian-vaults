@@ -41,3 +41,9 @@ await dv.view("04 Interactive Labs/widget", {mode: "perplexity"});
 ```
 
 Резервная версия labs.html содержит исходные три тренажёра. Новые доступны в Dataview. Все данные синтетические.
+
+## Gradient Descent — поверхность ошибки
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "gradient"});
+```

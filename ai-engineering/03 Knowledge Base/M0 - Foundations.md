@@ -17,6 +17,8 @@ cssclasses: [lab-lesson]
 | [[Cross entropy and NLL\|NLL и Cross-Entropy]] | Повторение |
 | [[Perplexity\|Perplexity]] | Повторение |
 
+| [[Gradient Descent\|Gradient Descent — интуиция]] | Начат |
+
 ## Пять блоков для повторения
 1. Векторы: первые два урока.
 2. Retrieval metrics: следующие два урока.
@@ -24,5 +26,5 @@ cssclasses: [lab-lesson]
 4. Numerical Stability: раздел Softmax о стабильности и Log Probability.
 5. Loss & Metrics: NLL, Cross-Entropy и Perplexity.
 
-## Впереди — пока пауза
-Gradient descent, backpropagation, матрицы (углубление), train/validation/test, leakage, confidence intervals, paired bootstrap. Полный объём — [[Curriculum]].
+## Впереди
+Производные, learning rate, backpropagation, матрицы (углубление), train/validation/test, leakage, confidence intervals, paired bootstrap. Полный объём — [[Curriculum]].

@@ -47,3 +47,9 @@ await dv.view("04 Interactive Labs/widget", {mode: "perplexity"});
 ```dataviewjs
 await dv.view("04 Interactive Labs/widget", {mode: "gradient"});
 ```
+
+## Производная и касательная
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "derivative"});
+```

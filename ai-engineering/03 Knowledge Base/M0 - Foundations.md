@@ -19,6 +19,8 @@ cssclasses: [lab-lesson]
 
 | [[Gradient Descent\|Gradient Descent — интуиция]] | Начат |
 
+| [[Derivatives\|Производные — локальный наклон]] | Начат |
+
 ## Пять блоков для повторения
 1. Векторы: первые два урока.
 2. Retrieval metrics: следующие два урока.

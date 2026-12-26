@@ -8,7 +8,7 @@ cssclasses: [lab-home]
 > Цель: Applied AI / Agentic Systems Engineer.
 
 > [!tip] Продолжить обучение
-> **[[Gradient Descent|M0.21 — Gradient Descent]]**
+> **[[Derivatives|M0.22 — Производные]]**
 > Первые пять блоков повторены; начинаем Learning & Optimization.
 
 ## Учебный маршрут

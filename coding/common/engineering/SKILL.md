@@ -21,6 +21,7 @@ Start with the smallest relevant set; do not load every reference for every codi
 
 | Decision in the task | Read |
 | --- | --- |
+| Keep an agent-authored patch focused and avoid redundant code, guessed APIs, or weak tests | [AI coding guardrails](references/ai-coding-guardrails.md) |
 | Naming, readable conditions, module boundaries, extraction | [Readability and boundaries](references/readability-and-boundaries.md) |
 | External inputs, configuration, runtime validation, compatibility | [Contracts and validation](references/contracts-and-validation.md) |
 | State transitions, persistence ordering, crash recovery, concurrent workers | [State and recovery](references/state-and-recovery.md) |

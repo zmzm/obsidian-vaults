@@ -16,6 +16,8 @@ This file is the map of the coding vault. Start here, then move into the most re
 
 For framework-independent module boundaries, runtime contracts, uncertain retries, crash recovery, and verification evidence, use [engineering](common/engineering/SKILL.md). Select the smallest relevant reference set alongside domain conventions.
 
+For AI coding agents, start with [AI coding guardrails](common/engineering/references/ai-coding-guardrails.md) when writing a patch.
+
 ## Root Files
 
 - [[AGENTS]] — operating rules for how to navigate and maintain this vault.

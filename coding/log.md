@@ -66,3 +66,8 @@ updated: 2026-10-23
 - Corrected the workspace README to describe `coding/` as an instruction library without raw/source ingestion layers.
 - Validation: both skill validators and changed-link/metadata/index checks passed. Four unconstrained Knowledge Router queries selected engineering and returned the relevant reference content using an isolated checkout and temporary cache; production indexes were not rebuilt.
 - Deferred: legacy exception labels for Nx module structure, protected-endpoint authorization, DTO validation, and unique-constraint handling remain in backend skills. They are ordinary domain constraints/conventions rather than documented bypasses; correcting those categories is separate from this focused addition.
+
+## [2026-12-27] common | AI coding guardrails
+
+- Added an Engineering entry point, two focused rule notes, and an evidence note for common mistakes introduced by coding agents.
+- Added React, TypeScript, React Query, NestJS, and Prisma examples and linked to existing domain guidance.

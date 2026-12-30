@@ -59,3 +59,9 @@ await dv.view("04 Interactive Labs/widget", {mode: "derivative"});
 ```dataviewjs
 await dv.view("04 Interactive Labs/widget", {mode: "learning-rate"});
 ```
+
+## Вычисление производной — секущая и касательная
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "derivative-rule"});
+```

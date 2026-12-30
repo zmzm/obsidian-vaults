@@ -8,7 +8,7 @@ cssclasses: [lab-home]
 > Цель: Applied AI / Agentic Systems Engineer.
 
 > [!tip] Продолжить обучение
-> **[[Learning Rate|M0.23 — Learning Rate]]**
+> **[[Calculating Derivatives|M0.24 — Calculating Derivatives]]**
 > Первые пять блоков повторены; начинаем Learning & Optimization.
 
 ## Учебный маршрут

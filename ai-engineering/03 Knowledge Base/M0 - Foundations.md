@@ -23,6 +23,8 @@ cssclasses: [lab-lesson]
 
 | [[Learning Rate\|Learning Rate — размер шага]] | Начат |
 
+| [[Calculating Derivatives\|Правила вычисления производных]] | Начат |
+
 ## Пять блоков для повторения
 1. Векторы: первые два урока.
 2. Retrieval metrics: следующие два урока.

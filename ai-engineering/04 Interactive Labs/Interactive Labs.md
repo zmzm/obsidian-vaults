@@ -53,3 +53,9 @@ await dv.view("04 Interactive Labs/widget", {mode: "gradient"});
 ```dataviewjs
 await dv.view("04 Interactive Labs/widget", {mode: "derivative"});
 ```
+
+## Learning Rate — цикл обучения
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "learning-rate"});
+```

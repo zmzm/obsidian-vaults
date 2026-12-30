@@ -75,3 +75,5 @@ console.log(approximateDerivative(5)); // примерно 16
 > При −8 увеличиваем вес, при +8 уменьшаем. Величина шага пока не определена.
 
 [[Gradient Descent|← Предыдущий урок]] · [[M0 - Foundations|К оглавлению M0]]
+
+[[Learning Rate|Следующий урок →]]

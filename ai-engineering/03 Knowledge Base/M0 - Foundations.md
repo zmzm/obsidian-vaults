@@ -36,3 +36,5 @@ cssclasses: [lab-lesson]
 
 ## Впереди
 Производные, learning rate, backpropagation, матрицы (углубление), train/validation/test, leakage, confidence intervals, paired bootstrap. Полный объём — [[Curriculum]].
+
+- [[Partial Derivatives and Gradient|M0.26 — Partial Derivatives & Gradient]] — начат.

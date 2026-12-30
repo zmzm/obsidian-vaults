@@ -71,3 +71,9 @@ await dv.view("04 Interactive Labs/widget", {mode: "derivative-rule"});
 ```dataviewjs
 await dv.view("04 Interactive Labs/widget", {mode: "chain-rule"});
 ```
+
+## Частные производные и градиент
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "partial-gradient"});
+```

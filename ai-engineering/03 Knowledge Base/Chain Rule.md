@@ -96,3 +96,5 @@ console.log(lossAndGradient(2)); // { loss: 4, gradient: -8 }
 > p=8, e=2, L=4. Локальные производные в обратном порядке: 4, 1, 2. Общая производная 8, вес нужно уменьшить небольшим шагом.
 
 [[Calculating Derivatives|← Предыдущий урок]] · [[M0 - Foundations|К оглавлению M0]]
+
+[[Partial Derivatives and Gradient|Следующий урок →]]

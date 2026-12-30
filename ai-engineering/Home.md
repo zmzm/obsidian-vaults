@@ -27,3 +27,5 @@ cssclasses: [lab-home]
 [[Roadmap|Компетенции]] · [[Curriculum|Полная программа]] · [[Research|Исследования]] · [[Experiments|Эксперименты]] · [[Lab Vision|Концепция Lab]]
 
 [[Setup|Настройка оформления и плагинов]]
+
+Продолжить: [[Partial Derivatives and Gradient|M0.26 — Partial Derivatives & Gradient]].

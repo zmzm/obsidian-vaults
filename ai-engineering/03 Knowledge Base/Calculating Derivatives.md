@@ -116,3 +116,5 @@ function derivative(w: number) {
 Далее изучим Chain Rule — правило для вложенных функций, необходимое для понимания backpropagation.
 
 [[Learning Rate|← Предыдущий урок]] · [[M0 - Foundations|К оглавлению M0]]
+
+[[Chain Rule|Следующий урок →]]

@@ -25,6 +25,8 @@ cssclasses: [lab-lesson]
 
 | [[Calculating Derivatives\|Правила вычисления производных]] | Начат |
 
+| [[Chain Rule\|Chain Rule — правило цепочки]] | Начат |
+
 ## Пять блоков для повторения
 1. Векторы: первые два урока.
 2. Retrieval metrics: следующие два урока.

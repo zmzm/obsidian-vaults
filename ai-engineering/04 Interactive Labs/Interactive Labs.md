@@ -65,3 +65,9 @@ await dv.view("04 Interactive Labs/widget", {mode: "learning-rate"});
 ```dataviewjs
 await dv.view("04 Interactive Labs/widget", {mode: "derivative-rule"});
 ```
+
+## Chain Rule — вычислительный граф
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "chain-rule"});
+```

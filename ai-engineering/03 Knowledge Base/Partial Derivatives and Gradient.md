@@ -125,3 +125,5 @@ console.log(w, b); // 2.2, 1.6
 > Prediction=5, error=−1, loss=1, dw=−4, db=−2. Новые w=2.4, b=1.2.
 
 [[Chain Rule|← Предыдущий урок]] · [[M0 - Foundations|К оглавлению M0]]
+
+[[Backpropagation|Следующий урок →]]

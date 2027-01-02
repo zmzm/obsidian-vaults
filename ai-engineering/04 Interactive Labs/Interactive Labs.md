@@ -77,3 +77,9 @@ await dv.view("04 Interactive Labs/widget", {mode: "chain-rule"});
 ```dataviewjs
 await dv.view("04 Interactive Labs/widget", {mode: "partial-gradient"});
 ```
+
+## Backpropagation
+
+```dataviewjs
+await dv.view("04 Interactive Labs/widget", {mode: "backprop"});
+```
